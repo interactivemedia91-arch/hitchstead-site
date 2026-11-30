@@ -264,7 +264,7 @@ Soft, rounded, app-like. Radii step from the smallest cell to the device: day ce
 - **Do** keep the four day colours and orange exactly as the app uses them, with a legend wherever they appear together.
 - **Do** set all text on the band in full Cream Paper (#FFFCF4).
 - **Do** use the single Sheet lift shadow (`0 22px 48px rgba(32,51,63,.14), 0 3px 8px rgba(32,51,63,.06)`) for anything that lifts, and nothing else.
-- **Do** keep the App Store badge as the only call to action, and state the price plainly ($9.99 once, free to start).
+- **Do** keep the App Store badge as the only call to action, and state the price plainly ($14.99 once, free to start).
 - **Do** use tabular numerals for every date in a grid.
 
 ### Don't:
