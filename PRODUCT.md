@@ -25,7 +25,7 @@ Hitchstead is an iPhone calendar built for rotation work. Pick a rotation, say w
 
 - **Change a hitch that ran long without breaking the rotation**: add holdover days, time off, a swap or a travel day; only the picked dates change and the rest stays where it was; see the effect before saving ("Next hitch still starts Thu, Oct 29").
 - **Family follows free through iCloud**: a private invite link, no account, updates by itself, a notification when the homecoming moves.
-- **Pay once**: $14.99, no subscription. Free to start.
+- **Pay once**: $9.99, no subscription. Free to start.
 - **Works with no signal**: schedule, countdown and widgets live on the iPhone.
 
 ## Operating Context
@@ -42,7 +42,7 @@ Source of truth: the App Store description in `~/Code/hitchstead/docs/app-store-
 - Holidays (US and Australian sets) and personal dates with who's home; Christmas five years ahead; plan time off or ask to be home with a ready-made message.
 - Year view; send a month or the year as a picture.
 - Widgets: Home Screen and Lock Screen, for yourself or someone you follow.
-- Free tier: set up the rotation, the next 90 days, preview changes, widgets. Unlock ($14.99 once): save changes, every month, invite home, publish to Apple Calendar, export. Followers free.
+- Free tier: set up the rotation, the next 90 days, preview changes, widgets. Unlock ($9.99 once): save changes, every month, invite home, publish to Apple Calendar, export. Followers free.
 - iPhone only. App Store id 6827233338; US name "Hitchstead: Oilfield Calendar", AU name "Hitchstead: FIFO Roster".
 - Support email: hello@hitchstead.com (Cloudflare Email Routing, set up 20 Nov 2026).
 

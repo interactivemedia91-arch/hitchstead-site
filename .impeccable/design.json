@@ -383,7 +383,7 @@
       "kind": "custom",
       "refersTo": "",
       "description": "Two ruled columns under a 2px ink rule; serif amount, no boxed cards.",
-      "html": "<div class=\"ds-tiers\"><div class=\"ds-tier\"><h3>Free</h3><p class=\"ds-amount\">$0 <span>to start</span></p></div><div class=\"ds-tier\"><h3>Unlock</h3><p class=\"ds-amount\">$14.99 <span>once · no subscription</span></p></div></div>",
+      "html": "<div class=\"ds-tiers\"><div class=\"ds-tier\"><h3>Free</h3><p class=\"ds-amount\">$0 <span>to start</span></p></div><div class=\"ds-tier\"><h3>Unlock</h3><p class=\"ds-amount\">$9.99 <span>once · no subscription</span></p></div></div>",
       "css": ":host{--band-top:#1E7F72;--band-bottom:#10564C;--on-band:#FFFCF4;--ground:#F7F3E8;--surface:#FFFCF4;--ink:#20333F;--ink-soft:#52626B;--accent:#17675D;--rule:#D9D2C1;--day:#E6D3A6;--night:#B8C5E8;--home:#A6D9C7;--travel:#D4DE7C;--held:#EE7F33;--held-label:#8D451A;--serif:\"New York\",ui-serif,Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,\"SF Pro Text\",\"Helvetica Neue\",Arial,sans-serif;--shadow:0 22px 48px rgba(32, 51, 63, .14), 0 3px 8px rgba(32, 51, 63, .06);} .ds-tiers{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--ink);color:var(--ink);} .ds-tier{padding:22px 24px 6px 0;} .ds-tier+.ds-tier{padding-left:24px;border-left:1px solid var(--rule);} .ds-tier h3{font:700 22px var(--serif);margin:0;} .ds-amount{font:700 38px/1.1 var(--serif);letter-spacing:-.02em;margin:6px 0 16px;} .ds-amount span{font:650 15px var(--sans);letter-spacing:0;color:var(--accent);margin-left:6px;}"
     },
     {
@@ -443,7 +443,7 @@
       "**Do** keep the four day colours and orange exactly as the app uses them, with a legend wherever they appear together.",
       "**Do** set all text on the band in full Cream Paper (#FFFCF4).",
       "**Do** use the single Sheet lift shadow (`0 22px 48px rgba(32,51,63,.14), 0 3px 8px rgba(32,51,63,.06)`) for anything that lifts, and nothing else.",
-      "**Do** keep the App Store badge as the only call to action, and state the price plainly ($14.99 once, free to start).",
+      "**Do** keep the App Store badge as the only call to action, and state the price plainly ($9.99 once, free to start).",
       "**Do** use tabular numerals for every date in a grid."
     ],
     "donts": [
